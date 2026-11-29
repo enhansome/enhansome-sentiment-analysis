@@ -73,11 +73,11 @@
                 "id": 11008076,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-24T21:06:21Z",
+                "last_commit": "2026-11-29T03:25:11Z",
                 "open_issues": 197,
                 "owner": "stanfordnlp",
                 "repo": "CoreNLP",
-                "stars": 10130,
+                "stars": 10129,
                 "topics": [
                   "named-entity-recognition",
                   "natural-language-processing",
@@ -434,7 +434,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:24:18.515Z",
+    "last_updated": "2026-11-29T16:30:23.436Z",
     "original_repository_info": {
       "archived": false,
       "description": "😀😄😂😭 A curated list of Sentiment Analysis methods, implementations and misc. 😥😟😱😤 ",
